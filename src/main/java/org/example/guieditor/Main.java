@@ -42,13 +42,6 @@ public class Main extends Application {
                             display.setText("");
                             break;
                         case "=":
-                            try {
-                                ScriptEngine engine = new ScriptEngineManager().getEngineByName("JavaScript");
-                                Object result = engine.eval(display.getText());
-                                display.setText(result.toString());
-                            } catch (ScriptException ex) {
-                                display.setText("Chyba");
-                            }
                             break;
                         default:
                             display.setText(display.getText() + text);
@@ -58,7 +51,7 @@ public class Main extends Application {
         }
 
         Scene scene = new Scene(root, 250, 300);
-        stage.setTitle("Mini kalkulačka");
+        stage.setTitle("Kalkulačka");
         stage.setScene(scene);
         stage.show();
     }
